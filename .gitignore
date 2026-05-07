@@ -1,0 +1,36 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments and secrets
+.env
+backend/.env
+*.env
+
+# Runtime data
+data/
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local model artifacts and checkpoints
+outputs_partB_lm/
+*.safetensors
+*.pt
+*.pth
+*.bin
+checkpoint-*/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Tooling scratch space
+.claude/
+tmp_test/
+test_temp/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
